@@ -9,7 +9,7 @@ import { Sparkles, MapPin, Calendar, Clock } from "lucide-react";
  * Accents: Silver
  */
 
-const backgroundMusic = "/Jim Brickman - The Gift ft. Collin Raye, Susan Ashton (Lyrics) [Vgt-WiimkYI] (1).mp3";
+const backgroundMusic = "/gele_ran_mala.mp3";
 
 const flowerImage = "/silver_orchid.png";
 const flowerCornerImage = "/silver_orchid_corner.png";
