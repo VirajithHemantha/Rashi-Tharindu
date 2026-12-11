@@ -8,19 +8,19 @@
   --font-montserrat: "Montserrat", sans-serif;
   --font-playball: "Playball", cursive;
 
-  --color-sage: #C0C0C0;
-  --color-paper: #FFFFFF;
+  --color-sage: #B9A6D9;
+  --color-paper: #FCFAFF;
 
-  --color-theme-50: #F9FAFB;
-  --color-theme-100: #F3F4F6;
-  --color-theme-200: #E5E7EB;
-  --color-theme-300: #D1D5DB;
-  --color-theme-400: #C0C0C0;
-  --color-theme-500: #9CA3AF;
-  --color-theme-600: #6B7280;
-  --color-theme-700: #4B5563;
-  --color-theme-800: #374151;
-  --color-theme-900: #1F2937;
+  --color-theme-50: #FAF7FD;
+  --color-theme-100: #F3EDFA;
+  --color-theme-200: #E6DCF5;
+  --color-theme-300: #D2C1EC;
+  --color-theme-400: #B9A2DF;
+  --color-theme-500: #9B82C9;
+  --color-theme-600: #7C63AC;
+  --color-theme-700: #634D8F;
+  --color-theme-800: #4C3A72;
+  --color-theme-900: #362854;
 }
 
 .silver-border {
